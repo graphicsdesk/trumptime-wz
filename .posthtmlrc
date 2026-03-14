@@ -7,12 +7,249 @@
       "root": "./src/partials",
       "locals": {
         "top": [],
-        "body": [],
-        "USE_NEWS_NAV": true,
-        "USE_EYE_NAV": false,
-        "USE_COVER_HED": false,
+        "body": [
+          {
+            "type": "text",
+            "value": "Columbia was the first victim of the Trump administration’s wrath. Harvard was not far behind."
+          },
+          {
+            "type": "text",
+            "value": "Three weeks after President Donald Trump’s administration cut $400 million in federal funding to Columbia on March 7, 2025, it placed $8.7 billion in federal grants and $256 million in contracts for Harvard University under review.<b> </b>By mid-May, additional cuts had brought the value of Harvard’s frozen or terminated grants to about $3 billion, far surpassing the scope of Columbia’s lost funding."
+          },
+          {
+            "type": "text",
+            "value": "The cuts followed a March 10, 2025, letter to dozens of colleges and universities, including Columbia and Harvard, that threatened funding cuts if antisemitism concerns remained unaddressed. Nearly a year later, the two universities remain in diametrically different circumstances with the federal administration and with students, faculty, and alumni of each school."
+          },
+          {
+            "type": "text",
+            "value": "***"
+          },
+          {
+            "type": "text",
+            "value": "On March 8, 2025, Leo Terrell, senior counsel in the Department of Justice, warned: “We’re gonna bankrupt these universities. We’re going to take away every single federal dollar.”"
+          },
+          {
+            "type": "text",
+            "value": "Though she’d been wary of Trump’s reelection, Victoria Frye hadn’t given much thought to how a second term could threaten the numerous grants that funded her research. Frye, a professor at the School of Social Work and co-director of Columbia’s Social Intervention Group, does research that focuses on HIV prevention—more specifically, on prevention among gay, bisexual, and “same-gender-loving” men who have sex with men of color."
+          },
+          {
+            "type": "text",
+            "value": "Then, a notice of award, which announces the next year of funding for multiyear grants, which she expected to receive on March 1, 2025 didn’t arrive. Concern set in. She grew worried that the entire prepositional phrase of the study’s title explaining who the study was for—same-gender-loving men—had been flagged."
+          },
+          {
+            "type": "text",
+            "value": "Preemptively altering the language to release their funding was a distinctly uncomfortable decision to make. The phrase “same-gender-loving” was integral to the leadership team, helmed by Black gay men—which was also the population of interest they hoped to recruit into the study. Abandoning “same-gender-loving” felt like abandoning the people the study was for."
+          },
+          {
+            "type": "text",
+            "value": "And it coincided with a deep frustration toward University administration. Frye’s team sent a message to then-interim University President Katrina Armstrong. “Basically, we begged her not to make an agreement with the federal government,” Frye said. “We begged her to stand up for us, and the people that are enrolled in our studies.”"
+          },
+          {
+            "type": "text",
+            "value": "The University did not stand up. After the University finalized its agreement with the Trump administration in July, Frye’s team met again and weighed the trade-offs of cutting “same-gender-loving” from the study."
+          },
+          {
+            "type": "text",
+            "value": "Ultimately, her team came to the agreement that “the damage had already been done,” she said. They begrudgingly removed it. The notice of award came. Their work continued."
+          },
+          {
+            "type": "text",
+            "value": "But post-deal, her team’s dynamics shifted. “Every team meeting started with people crying,” Frye said. They were, in a word, distraught."
+          },
+          {
+            "type": "text",
+            "value": "Seven months after the deal was signed, people are still crying. “When I say there are tears in almost every meeting, I mean it,” Frye said. “Maintaining morale of the study team,” she said, “is a constant effort. Students are weeping, faculty are weeping, and angry.”"
+          },
+          {
+            "type": "text",
+            "value": "If nothing else, she had hoped principle would make Columbia reluctant to acquiesce to demands. When the list of 13 demands were ultimately agreed upon, spirits dimmed: “There is a feeling of tremendous abandonment, right?”"
+          },
+          {
+            "type": "text",
+            "value": "“I sort of—I guess, naïvely—thought that a place like Columbia would pride itself on defending the role of the University as a public good,” she said. She, as the July deal would prove, was wrong."
+          },
+          {
+            "type": "text",
+            "value": "Daniel Malinsky, assistant professor in the department of biostatistics at the Mailman School of Public Health saw his grants put in limbo, too, after the initial March cuts. Like Frye, his grant renewal letters simply did not come."
+          },
+          {
+            "type": "text",
+            "value": "Malinsky threw himself into conversation with other faculty, trying to strategize how to restore funding without supporting the University’s acquiescence. As an uptown faculty member, he was especially concerned about the growing stereotype that faculty—at the Columbia University Irving Medical Center, in particular—wanted Columbia to sign a deal with the federal government. He joined CUIMC Stands Up, a grassroots group of faculty putting pressure on Armstrong. Frye joined as well."
+          },
+          {
+            "type": "text",
+            "value": "The group sought to make clear that they wanted “to preserve academic freedom just as much as any humanities or social science professor wants to preserve academic freedom,” Malinsky said. “And we care about our students just as much as any humanities or social science professor cares about their students.”"
+          },
+          {
+            "type": "text",
+            "value": "As morale dipped on his campus, he held out a shred of hope that the complaints lodged against Columbia would be formally investigated or that the funding cuts would otherwise go through a traditional legal process. He was shocked to see Columbia bypass that."
+          },
+          {
+            "type": "text",
+            "value": "Despite Malinsky’s and Frye’s efforts—cosigned by thousands of students, alumni and faculty—Columbia signed the deal. University administration vowed it was the only possible solution."
+          },
+          {
+            "type": "text",
+            "value": "“We carefully explored all options open to us. We might have achieved short-term litigation victories, but not without incurring deeper long-term damage—the likely loss of future federal funding, the possibility of losing accreditation, and the potential revocation of visa status of thousands of international students,” acting University President Claire Shipman, CC ’86, SIPA ’94, wrote in a letter to the University community shortly after the federal deal’s ink dried."
+          },
+          {
+            "type": "text",
+            "value": "In Cambridge, Massachusetts, however, urgency had a different timeline. Almost a year after first entering negotiations with the Trump administration, it still has not reached a conclusion."
+          },
+          {
+            "type": "text",
+            "value": "***"
+          },
+          {
+            "type": "text",
+            "value": "Evelyn Kim graduated from Harvard in 1995. Now, she’s based in Europe, six hours ahead of Massachusetts. Kim found out that Harvard’s funding had been slashed on March 31, 2025, while most of her fellow alumni were asleep. “It was definitely a gut punch,” she said. “It was like, ‘you have got to be kidding me.’”"
+          },
+          {
+            "type": "text",
+            "value": "The shock wore off quickly, though. The Trump administration was “trying to litigate Harvard to death,” she said."
+          },
+          {
+            "type": "text",
+            "value": "As she spoke to other alumni, a question started to circulate: “Oh my god, what are we going to do?”"
+          },
+          {
+            "type": "text",
+            "value": "The answer was, at least in part, mobilizing alumni across decades. Crimson Courage, for which Kim now serves as the co-chair of communications, is a group of 15,000 to 20,000 Harvard alumni dedicated to defending academic freedom and higher education from Trump’s attacks. Its numbers far trump the various efforts of Columbia alumni to organize: Columbia Alumni for Academic Freedom, the largest signature movement from Columbia alumni, listed 5,000 signatories on an April 2025 statement denouncing federal oversight."
+          },
+          {
+            "type": "text",
+            "value": "Some Harvard alumni, including Kim herself, were not particularly tapped into the Harvard community in the decades following their graduation—that is, until worries over acquiescence appeared."
+          },
+          {
+            "type": "text",
+            "value": "Kim had gone to class reunions and donated to financial aid funds over the years, but is not one of the “gung-ho” Harvard alumni, she said. Others, like Miles Rapoport, who attended Harvard in 1967 and later served as Connecticut’s secretary of state, held positions at Harvard but didn’t focus on the school internally."
+          },
+          {
+            "type": "text",
+            "value": "Rapoport has spent the last five years as a senior practice fellow in American Democracy at the Harvard Kennedy School, but looked outward in his work. He, like the Columbia community, had been unprepared for what the federal government’s attacks on higher education would look like. “I would not have expected, not since the bad old days of McCarthyism, this kind of an attack on higher education,” he said."
+          },
+          {
+            "type": "text",
+            "value": "But, when the moment arrived, he said, he “had an obligation to stand up.” Initial Crimson Courage calls focused on making sure Harvard didn’t cave to Trump. Then, Harvard President Alan Garber resisted a list of demands the federal government set. The group “immediately pivoted,” Rapoport said, to being supportive of Harvard because its alma mater was, “in fact, leading the fight against Trump’s attack on higher education.”"
+          },
+          {
+            "type": "text",
+            "value": "Since the March cancellation of funding, many Harvard alumni have grown prouder of their alma mater."
+          },
+          {
+            "type": "text",
+            "value": "At the Harvard commencement ceremony in May, Garber received numerous standing ovations during his address—especially after making a point to welcome international students. At the same time, Harvard’s attorneys were fighting the federal government in court over their right to continue to enroll students relying on student visas to attend."
+          },
+          {
+            "type": "text",
+            "value": "In New York City, Shipman was booed throughout her address, pausing numerous times and failing to be heard over chants of “Free Mahmoud.”"
+          },
+          {
+            "type": "text",
+            "value": "Rapoport cites commencement as a turning point for Harvard. “I think that demonstrated what the cost, what the enormous cost of capitulating to the authoritarian Trump agenda would be,” he said. “The loss of all of that admiration and appreciation and innovation would go away completely. ... Is that worth more than $2.7 billion? I think it absolutely was.”"
+          },
+          {
+            "type": "text",
+            "value": "When it came to the letter threatening academic freedom and funding, he said, “I think Harvard had very little choice but to stand up and fight.”"
+          },
+          {
+            "type": "text",
+            "value": "For Kim, whose niece is an undergraduate at Columbia, she recognizes that trusting and liking college administrations is not a given at all schools facing Trump’s threats. She hopes that Harvard can be a beacon for other schools that, unlike Columbia, have yet to settle. “It’s not only that all of us have a great amount of loyalty to our alma mater, it’s also the fact that we realize there’s an existential threat,” she said."
+          },
+          {
+            "type": "text",
+            "value": "Harvard can do better, of course, she said. But, ultimately, “They’ve done a pretty remarkable job. I’m impressed,” she said. “There are things that I think Harvard could do better. But you know what? What university doesn’t?”"
+          },
+          {
+            "type": "text",
+            "value": "***"
+          },
+          {
+            "type": "text",
+            "value": "The Harvard community’s pride in its university is not synonymous with complete institutional loyalty nor blindness to Harvard’s regressions. Diversity, equity and inclusion initiatives, specifically, remain touchy subjects in light of Trump’s re-election."
+          },
+          {
+            "type": "text",
+            "value": "Eli Johnson-Visio, a senior at Harvard, spent last summer doing biomolecular research on campus for his senior thesis. When the federal administration cut the college grant funding his work, the principal investigator of his lab worked to ensure his research could continue, which he was grateful for. But, he was less relieved to return this fall to a campus that had shuttered its office for LGBTQ students and reassigned the previously designated employees elsewhere. Interestingly enough, at the end of the 2024-25 academic year, he met with the director of the LGBTQ office out of preemptive concern about how DEI offices would be affected. Johnson was told not to worry."
+          },
+          {
+            "type": "text",
+            "value": "For Johnson, co-president of Harvard’s Queer Students Association, those changes were devastating. During his first two and a half years at Harvard, support for diverse groups was run primarily through and by Harvard staff. Now, the brunt is on student organizers like himself."
+          },
+          {
+            "type": "text",
+            "value": "When he was a first-year, “We had events that we could attend that were entirely planned by the university, entirely planned by our office, or entirely planned by our staff,” he told <i>The Eye</i>. “But now, all queer programming is planned by me and the other groups of students who have incredibly busy schedules, incredibly busy lives and other commitments and responsibilities.” The onus is on him to apply for grants, plan events, and distribute funding and resources to students in need."
+          },
+          {
+            "type": "text",
+            "value": "At the fall 2026 student activities fair, he said, students approached the Queer Students Association table confused. “They thought it was against the rules to have a queer organization anymore,” he said."
+          },
+          {
+            "type": "text",
+            "value": "In addition to closing the LGBTQ office, Harvard dissolved its offices for minority students and women and stopped funding affinity group graduation celebrations. Even if Harvard refuses to sign a deal with the Trump administration, Rapoport said, the university has not acted perfectly. “Harvard still needs to examine whether they had given away too much in anticipation of the Trump attack,” Rapoport said."
+          },
+          {
+            "type": "text",
+            "value": "Johnson hopes that—as Harvard continues working with the Trump administration—the university resists acquiescence with more transparency."
+          },
+          {
+            "type": "text",
+            "value": "Students at Harvard, he said, are wondering, “What the hell is going on? What is the future university going to look like? Could you please tell us? And the response has mostly been silence.”"
+          },
+          {
+            "type": "text",
+            "value": "Rapoport stressed that now is not the time for Harvard to get cold feet. “If you can bring the higher education system under the thumb of the government,” he said, “that’s a very important part in being able to impose authoritarianism.<i>”</i>"
+          },
+          {
+            "type": "text",
+            "value": "***"
+          },
+          {
+            "type": "text",
+            "value": "Frye and Malinsky have watched Harvard’s extended fight from an institution that is no longer fighting. It brings up upsetting questions for the two that rallied valiantly against Columbia’s deal, but were told by administration that signing the July 23 deal was the only path forward for Columbia."
+          },
+          {
+            "type": "text",
+            "value": "Harvard’s ongoing litigation proves that it’s “demonstrably false that there was no other way for Columbia to behave at that moment, because other universities and other institutions took other paths,” Malinsky said. “And Columbia had those options available to it as well.”"
+          },
+          {
+            "type": "text",
+            "value": "“There’s a lot that the University could be doing and could have done.” Frye agreed. “But they didn’t, and they’re not.”"
+          },
+          {
+            "type": "graphic",
+            "value": {
+              "asset": "trump_timeline.html"
+            }
+          },
+          {
+            "type": "text",
+            "value": "<i>University News Editor Spencer Davis contributed reporting.</i>"
+          },
+          {
+            "type": "text",
+            "value": "<i>Managing Editor of </i>The Eye <i>Maya Henry can be contacted at </i><a href=\"mailto:maya.henry@columbiaspectator.com\"><i>maya.henry@columbiaspectator.com</i></a><i>. </i>"
+          },
+          {
+            "type": "text",
+            "value": "<i>Senior Data Visualization Reporter Wilson Zhen can be contacted at </i><a href=\"mailto:jenny.ye@columbiaspectator.com\"><i>jenny.ye@columbiaspectator.com</i></a><i>. </i><i>Follow Spectator on X </i><a href=\"https://twitter.com/columbiaspec?lang=en\"><i>@ColumbiaSpec</i></a><i>.</i>"
+          },
+          {
+            "type": "text",
+            "value": "<b><i>Want to keep up with breaking news? Subscribe to our </i></b><a href=\"https://columbiaspectator.us4.list-manage.com/subscribe?u=a3d2eeb1ae5560ca04f82f042&id=e51c51d62d\"><b><i>email newsletter </i></b></a><b><i>and like Spectator on </i></b><a href=\"https://www.facebook.com/columbiaspectator\"><b><i>Facebook</i></b></a><b><i>. </i></b>"
+          }
+        ],
+        "headline": "Trump Threatened Harvard’s and Columbia’s Funding. A Year Later, Only Harvard Is Still Fighting.",
+        "date": "March 13, 2026",
+        "byline": "By <a href=\"https://www.columbiaspectator.com/contributors/maya-henry/\">Maya Henry</a>",
+        "byline2": "Graphic by <a href=\"https://www.columbiaspectator.com/contributors/wilson-zhen/\">Wilson Zhen</a>",
+        "cover_asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/SKUTPWMB5VHLNJJ3ZXFXBQNNXE.png",
+        "cover_caption": "Eva Vu-Stern / Deputy Illustrations Editor",
+        "USE_NEWS_NAV": false,
+        "USE_EYE_NAV": true,
+        "USE_COVER_HED": true,
         "IS_EMBED": false,
-        "DOC_URL": null
+        "DOC_URL": "https://docs.google.com/document/d/13nFo5oi_ToKXVfaRn2uDaqSbfYQoUdYONxcxM8Df8sc/edit?usp=sharing"
       }
     }
   }
